@@ -10,6 +10,9 @@
     <packaging>pom</packaging>
     <modules>
         <module>solid</module>
+        <module>creational_patterns</module>
+        <module>structural_patterns</module>
+        <module>behavioral_patterns</module>
     </modules>
 
     <properties>
